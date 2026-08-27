@@ -1,0 +1,16 @@
+/* 408-IDENTITY-1.10 — agency authority + mnemonic continuity */
+.agency-identity-lockup{display:inline-flex;align-items:center;gap:12px;min-width:0;color:#08285a;text-decoration:none}
+.agency-identity-lockup__mark{display:block;width:112px!important;max-width:112px!important;height:auto!important;flex:0 0 auto;border-radius:7px}
+.agency-identity-lockup__copy{display:flex;flex-direction:column;min-width:0;line-height:1.18;text-align:left}
+.agency-identity-lockup__copy strong{font-size:.82rem;letter-spacing:.01em;color:#08285a;white-space:normal}
+.agency-identity-lockup__copy small{margin-top:4px;font-size:.66rem;color:#53647b;white-space:normal}
+.site-header{height:auto!important;min-height:92px}
+.brand{display:inline-flex!important;align-items:center;max-width:min(480px,68vw);text-decoration:none}
+.brand>.agency-identity-lockup{max-width:100%}
+.footer-brand .agency-identity-lockup,.local-footer-brand .agency-identity-lockup,.ui3-footer-brand .agency-identity-lockup,.life-brand .agency-identity-lockup,.life-ops-brand .agency-identity-lockup{background:#fff;border-radius:12px;padding:9px 11px;color:#08285a}
+.agency-mnemonic-note{margin:0;padding:9px 18px;text-align:center;background:#eef4fa;border-bottom:1px solid #dbe3ec;color:#34465f;font-size:.8rem;font-weight:700}
+.local-separation-note,.local-separation-banner{margin:0;padding:11px 18px;text-align:center;background:#fff7df;border-bottom:1px solid #eed89b;color:#4e4020;font-size:.79rem;line-height:1.45}
+@media(max-width:700px){.site-header{min-height:78px}.agency-identity-lockup{gap:8px}.agency-identity-lockup__mark{width:78px!important;max-width:78px!important}.agency-identity-lockup__copy strong{font-size:.68rem}.agency-identity-lockup__copy small{font-size:.58rem}.brand{max-width:72vw}.header-contact strong{font-size:.8rem}.agency-mnemonic-note{font-size:.72rem;padding:8px 12px}}
+@media(max-width:360px){.agency-identity-lockup__mark{width:68px!important;max-width:68px!important}.agency-identity-lockup__copy small{display:none}.agency-identity-lockup__copy strong{font-size:.64rem}.brand{max-width:74vw}}
+@media(forced-colors:active){.agency-identity-lockup,.agency-mnemonic-note,.local-separation-note,.local-separation-banner{border:1px solid CanvasText}.agency-identity-lockup__mark{forced-color-adjust:none}}
+@media(prefers-reduced-motion:reduce){.agency-identity-lockup *{transition:none!important;animation:none!important}}
