@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//408FARMERS//Dylan Haysbert//EN
+N:Haysbert;Dylan;;;
+FN:Dylan Haysbert
+ORG:Virginia Tam Insurance Agency\, Inc.
+TITLE:Insurance Producer
+TEL;TYPE=CELL,VOICE:+14083276377
+EMAIL;TYPE=INTERNET,WORK:dylan.vtam@farmersagency.com
+URL;TYPE=WORK:https://408farmers.com/
+ADR;TYPE=WORK:;;833 Corporate Way;Fremont;CA;94539;United States
+NOTE:Farmers Insurance Producer. CA license 4528400.
+REV:20260827T000000Z
+END:VCARD
