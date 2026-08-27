@@ -1,0 +1,13 @@
+.pvx-native-entry{width:min(100%,660px);margin:0 auto;padding:clamp(24px,5vw,44px);border:1px solid rgba(8,40,90,.12);border-radius:28px;background:rgba(255,255,255,.97);box-shadow:0 24px 70px rgba(8,40,90,.12);color:#142a3d}
+.pvx-native-entry__kicker{display:block;margin-bottom:10px;color:#176f50;font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.pvx-native-entry h2{margin:0;color:#082846;font-size:clamp(1.7rem,5vw,2.55rem);line-height:1.08}
+.pvx-native-entry>p{margin:14px 0 0;color:#526a7c;font-size:1rem}
+.pvx-native-entry__choices{display:grid;gap:12px;margin-top:24px}
+.pvx-native-entry__choice{min-height:52px;width:100%;padding:14px 18px;border:1px solid #b8cbd6;border-radius:15px;background:#fff;color:#082846;font:700 1rem/1.25 inherit;text-align:left;cursor:pointer;touch-action:manipulation}
+.pvx-native-entry__choice:hover,.pvx-native-entry__choice:focus-visible{border-color:#1478c9;box-shadow:0 0 0 4px rgba(20,120,201,.12)}
+.pvx-native-entry__choice.is-primary{border-color:#158a48;background:#158a48;color:#fff}
+.pvx-native-entry__boundary{font-size:.88rem!important}
+body[data-pvx-native-entry]:not([data-pvx-legacy-recovery="true"]) form[data-coveragefit-after-submit="true"]{display:none!important}
+body[data-pvx-native-entry] input,body[data-pvx-native-entry] select,body[data-pvx-native-entry] textarea{font-size:16px}
+@media(max-width:520px){.pvx-native-entry{padding:24px 18px;border-radius:22px}.pvx-native-entry__choice{min-height:48px}}
+@media(prefers-reduced-motion:reduce){.pvx-native-entry *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
