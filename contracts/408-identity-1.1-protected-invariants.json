@@ -1,0 +1,24 @@
+{
+  "contract": "408-identity-protected-invariants-v1",
+  "protected": [
+    "public_routes_and_canonical_urls",
+    "408farmers.com",
+    "review.408farmers.com",
+    "408-FARMERS_contact_mnemonic",
+    "utm_source=408farmers",
+    "technical_408farmers_namespaces",
+    "same_origin_api_lead",
+    "approved_formspree_fallback",
+    "secure_post_only_pvx_bootstrap",
+    "no_pii_in_urls_or_analytics",
+    "tech_pvx_1.10_progressive_capture",
+    "zero_repeat_continuity",
+    "renter_and_homeowner_snapshot_paths",
+    "sms_suppression_and_channel_consent",
+    "professional_role_non_eligibility",
+    "life_application_privacy_and_queue_boundaries",
+    "historical_release_evidence",
+    "no_bind_authorization"
+  ],
+  "release": "408-IDENTITY-1.10"
+}

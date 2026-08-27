@@ -1,0 +1,9 @@
+{
+  "contract": "408-identity-professional-tech-pvx-preservation-v1",
+  "release": "408-IDENTITY-1.5",
+  "routes": ["/tech/", "/healthcare/", "/teachers/", "/engineers/"],
+  "visible_program_label": "Professional coverage reviews",
+  "tech_pvx": "TECH-PVX-1.10",
+  "protected": ["role then housing then checkpoint", "anonymous skip", "secure POST bootstrap", "zero repeat", "renter Snapshot", "homeowner Snapshot", "professional role is not eligibility"],
+  "status": "implemented"
+}

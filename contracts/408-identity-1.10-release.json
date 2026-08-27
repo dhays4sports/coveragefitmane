@@ -1,0 +1,9 @@
+{
+  "contract": "408-identity-release-v1",
+  "release": "408-IDENTITY-1.10",
+  "implementation_complete": true,
+  "production_certification": "withheld",
+  "blocking_gate": "Playwright browser execution at required widths",
+  "deployment_dependency": "Run the included browser harness with a compatible Chromium binary, then execute the production canary checklist.",
+  "rollback": "Redeploy the verified baseline archive with SHA-256 175857c80d554c950f82585f6c5ed766796a8e620acafeeb34f8f02223be35c0."
+}

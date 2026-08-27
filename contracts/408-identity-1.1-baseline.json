@@ -1,0 +1,31 @@
+{
+  "baseline_archive_sha256": "175857c80d554c950f82585f6c5ed766796a8e620acafeeb34f8f02223be35c0",
+  "contract": "408-identity-baseline-v1",
+  "custom_logo_assets": [
+    {
+      "disposition": "preserved_unmodified_and_unreferenced_at_runtime",
+      "path": "shared/assets/408-farmers-logo-506.webp",
+      "sha256": "0c1d0a9b7d3dc1776fb82286ca38211a0405dd8377a428d134ca91e6d85ca7f7"
+    },
+    {
+      "disposition": "preserved_unmodified_and_unreferenced_at_runtime",
+      "path": "shared/assets/408-farmers-logo-white-506.webp",
+      "sha256": "b61d72311e7e9fcb097ff94de7496af4c57a6fd16da195eccd2409ae1e4af9b2"
+    },
+    {
+      "disposition": "preserved_unmodified_and_unreferenced_at_runtime",
+      "path": "shared/assets/408-farmers-logo-white.png",
+      "sha256": "6581528c3c2a21d2f93050a4c9ead83477eea30deab17d218cc1be6bd661a6e0"
+    },
+    {
+      "disposition": "preserved_unmodified_and_unreferenced_at_runtime",
+      "path": "shared/assets/408-farmers-logo.png",
+      "sha256": "417b1015283708d11bcad3dd7fbbcc9a685b01e10413191971bfe8c88279e019"
+    }
+  ],
+  "html_route_count": 28,
+  "identity_occurrence_count": 259,
+  "recorded_at": "2026-08-27T21:01:54.331114+00:00",
+  "release": "408-IDENTITY-1.10",
+  "runtime_file_count": 231
+}

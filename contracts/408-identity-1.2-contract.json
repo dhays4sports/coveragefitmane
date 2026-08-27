@@ -1,0 +1,59 @@
+{
+  "consumer_hierarchy": [
+    {
+      "rank": 1,
+      "role": "carrier_credential",
+      "value": "Farmers Insurance Authorized Agency"
+    },
+    {
+      "rank": 2,
+      "role": "licensed_agency",
+      "value": "Virginia Tam Insurance Agency, Inc."
+    },
+    {
+      "license": "CA License #4528400",
+      "rank": 3,
+      "role": "producer",
+      "value": "Dylan Haysbert"
+    },
+    {
+      "rank": 4,
+      "role": "review_experience",
+      "value": "CoverageFit"
+    },
+    {
+      "phone": "+14083276377",
+      "rank": 5,
+      "role": "contact_mnemonic",
+      "value": "408-FARMERS"
+    },
+    {
+      "rank": 6,
+      "role": "acquisition_domain",
+      "value": "408farmers.com"
+    }
+  ],
+  "contract": "408-agency-authority-mnemonic-continuity-v1",
+  "mnemonic_explanation": "408-FARMERS is our memorable agency text line.",
+  "official_asset_policy": "Use inherited Farmers Authorized Agency assets without redraw, crop, recolor, tracing, distortion, synthesis, or invented lockup.",
+  "preserved_technical_identifiers": [
+    "408farmers.com",
+    "review.408farmers.com",
+    "utm_source=408farmers",
+    "408farmers-* build metadata",
+    "storage keys",
+    "DOM events",
+    "API correlation values",
+    "historical release identifiers"
+  ],
+  "prohibited_408farmers_roles": [
+    "carrier",
+    "insurance_company",
+    "licensed_agency",
+    "underwriting_authority",
+    "discount_authority",
+    "corporate_sub_brand",
+    "program_owner"
+  ],
+  "release": "408-IDENTITY-1.10"
+}

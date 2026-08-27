@@ -1,0 +1,7 @@
+{
+  "contract": "408-identity-core-route-migration-v1",
+  "release": "408-IDENTITY-1.4",
+  "routes": ["/", "/home/", "/auto-bundle/", "/buyer/", "/life/", "/score/", "/contact/", "/neighbor/"],
+  "protected_behavior": ["route continuity", "lead delivery", "CoverageFit entry", "SMS links", "save-contact vCard"],
+  "status": "implemented"
+}

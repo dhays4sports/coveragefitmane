@@ -1,0 +1,8 @@
+{
+  "contract": "408-identity-metadata-continuity-v1",
+  "release": "408-IDENTITY-1.8",
+  "migrated": ["titles", "descriptions", "social identity", "accessible logo names", "runtime icons", "schema"],
+  "preserved": ["408farmers.com", "review.408farmers.com", "canonical URLs", "routes", "utm_source=408farmers", "408farmers-* build metadata", "storage keys", "events", "API correlation values"],
+  "custom_logo_runtime_requests_allowed": false,
+  "status": "implemented"
+}

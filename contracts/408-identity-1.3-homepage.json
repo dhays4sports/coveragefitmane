@@ -1,0 +1,13 @@
+{
+  "contract": "408-identity-homepage-authority-v1",
+  "release": "408-IDENTITY-1.3",
+  "requirements": [
+    "static Farmers Authorized Agency credential",
+    "Virginia Tam Insurance Agency, Inc. readable without JavaScript",
+    "Dylan Haysbert producer role and CA License #4528400",
+    "mnemonic explanation appears exactly once",
+    "truthful InsuranceAgency structured data"
+  ],
+  "mnemonic_explanation": "408-FARMERS is our memorable agency text line.",
+  "status": "implemented"
+}

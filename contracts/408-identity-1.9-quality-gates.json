@@ -1,0 +1,9 @@
+{
+  "contract": "408-identity-quality-gates-v1",
+  "release": "408-IDENTITY-1.9",
+  "viewports": [320, 360, 390, 430, 768, 1280],
+  "automated_source_gates": ["keyboard hooks", "visible focus CSS", "accessible names", "static agency identity", "image dimensions", "forced colors", "reduced motion", "no framework dependency", "no PII in URLs or analytics", "security-boundary hash preservation"],
+  "browser_harness": "qa/test-408-identity-1.10-browser.mjs",
+  "browser_execution_status": "blocked_missing_chromium_binary",
+  "production_blocking": true
+}

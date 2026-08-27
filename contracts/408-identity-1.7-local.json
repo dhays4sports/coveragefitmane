@@ -1,0 +1,9 @@
+{
+  "contract": "408-local-identity-separation-v1",
+  "release": "408-IDENTITY-1.7",
+  "visible_identity": "408 Local",
+  "routes_preserved": ["/local/", "/local/detail/", "/local/join/", "/local/join/thank-you/"],
+  "required_boundary": "Participation does not affect insurance eligibility, pricing, underwriting, or coverage.",
+  "legacy_attribution_preserved": true,
+  "status": "implemented"
+}

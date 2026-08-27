@@ -1,0 +1,7 @@
+{
+  "contract": "408-identity-utility-operations-migration-v1",
+  "release": "408-IDENTITY-1.6",
+  "surfaces": ["thank-you pages", "privacy", "terms", "404", "life operations shell"],
+  "protected": ["life sensitive-data minimization", "encryption", "queue boundary", "access boundary", "retention boundary", "legal route continuity"],
+  "status": "implemented"
+}
